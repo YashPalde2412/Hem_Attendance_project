@@ -48,9 +48,9 @@ EMAIL_CONFIG = {
 
 OFFICE = {
     "name": "Hemm Associate Office",
-    "lat": 28.6139,
-    "lon": 77.2090,
-    "radius_m": 500,
+    "lat": 20.002854950757197,
+    "lon": 73.7772884786439,
+    "radius_m": 300,
 }
 
 conn = sqlite3.connect("attendance.db", check_same_thread=False)
